@@ -3,6 +3,17 @@ from abc import ABC, abstractmethod
 
 class Item(ABC):
     def __init__(self, title, author):
-        pass   # store title and author
+        self.title = title
+        self.author = author
 
-    # two abstract methods: describe and loan_days
+    @abstractmethod
+    def describe(self):
+        ...
+
+    @abstractmethod
+    def loan_days(self):
+        ...
+
+    @abstractmethod
+    def borrow(self):
+        ...
